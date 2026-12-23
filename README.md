@@ -1,5 +1,5 @@
 # Shanysa Jain
-Economics & Korean, UNC-Chapel Hill · [LinkedIn](www.linkedin.com/in/shanysa-jain-6b939b274) · shanysajain@gmail.com
+Economics & Korean, UNC-Chapel Hill · [LinkedIn](https://www.linkedin.com/in/shanysa-jain-6b939b274) · shanysajain@gmail.com
 
 ## Projects
 
